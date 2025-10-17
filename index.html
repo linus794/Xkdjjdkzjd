@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AviRP | Roleplay Server for Flyspil</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+    body {
+      background-color: #f9f9f9;
+      color: #1b1b1b;
+    }
+    header {
+      background-color: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 50px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.5em;
+      color: #002147;
+    }
+    .logo svg {
+      width: 50px;
+      height: 30px;
+    }
+    nav a {
+      color: #002147;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+    }
+    nav a:hover {
+      color: #d32f2f;
+    }
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(to bottom right, #d32f2f, #002147);
+      color: white;
+    }
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.2em;
+      margin-bottom: 20px;
+    }
+    .hero button {
+      background-color: white;
+      color: #d32f2f;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .hero button:hover {
+      background-color: #ffe6e6;
+    }
+    .upload {
+      text-align: center;
+      margin: 60px auto;
+      max-width: 600px;
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+    .upload h2 {
+      margin-bottom: 20px;
+      color: #002147;
+    }
+    .upload input[type="file"] {
+      border: 2px dashed #d32f2f;
+      padding: 30px;
+      width: 100%;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #002147;
+      color: white;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <!-- SVG Logo inspired by Norwegian Airlines -->
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 50">
+        <path d="M5 25 L60 10 L90 15 L95 25 L90 35 L60 40 L5 25 Z" fill="#d32f2f"/>
+        <circle cx="20" cy="25" r="3" fill="#002147"/>
+      </svg>
+      AviRP
+    </div>
+    <nav>
+      <a href="#">Hjem</a>
+      <a href="#">Om</a>
+      <a href="#">Galleri</a>
+      <a href="#">Kontakt</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Velkommen til AviRP</h1>
+    <p>Danmarks førende RP-server for flyspil — inspireret af Norwegian Airlines</p>
+    <button>Tilmeld dig nu</button>
+  </section>
+
+  <section class="upload">
+    <h2>Upload dine billeder</h2>
+    <input type="file" multiple>
+  </section>
+
+  <footer>
+    © 2025 AviRP | Roleplay server for aviation games
+  </footer>
+</body>
+        </html>
